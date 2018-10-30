@@ -15,7 +15,7 @@ The Arduino sketch is responsible for controlling the LED strip, receiving seria
     joined lobby/game
     game countdown
     game start
-    _in game events can happen in any order_
+    ** in game events can happen in any order **
         shoot (could be too annoying)
         flashbanged
         smoked
